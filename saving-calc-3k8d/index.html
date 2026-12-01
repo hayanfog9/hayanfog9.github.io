@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>예금·적금 이자 계산기 | JW의 AI 작업실</title>
+<title>예금·적금 이자 계산기 | 시침이네 테마가게</title>
 <meta name="description" content="예금이나 적금의 금액, 기간, 연이율을 넣으면 세전 이자, 이자소득세(15.4%), 세후 이자, 만기 수령액을 보여 줘요. 이율은 내가 넣는 값이고 은행별 계산과 다를 수 있는 참고용이에요. 입력한 내용은 저장하거나 전송하지 않아요.">
 <link rel="canonical" href="https://hayanfog9.github.io/saving-calc-3k8d/">
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
@@ -106,7 +106,7 @@ a{color:var(--acc)}footer{font-size:13px;color:var(--ink2);margin-top:26px}
 <li>지방세법 제103조의13 제1항(시행 2026. 1. 1.): 원천징수하는 소득세의 100분의 10을 개인지방소득세로 특별징수</li>
 <li>열어 보지 못한 것: 은행별 이자 계산·반올림 방식, 소액 부징수 등 세부 예외, 비과세 상품의 조건. 그래서 이 계산기는 이 부분을 단정하지 않아요.</li>
 </ul></div>
-<footer>© <a href="https://hayanfog9.github.io/">JW의 AI 작업실</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
+<footer>© <a href="https://hayanfog9.github.io/">시침이네 테마가게</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
 </div>
 <div id="toast" role="status"></div>
 <script>
@@ -151,7 +151,7 @@ function saveImg(){if(!window._lines)return;var W=1080,pad=56,L=window._lines,cv
   c.font='800 40px '+FONT;c.fillText('예금·적금 이자 계산',pad,100);var y=150;
   rows.forEach(function(ls,i){var last=i>=L.length-1;c.font=(i===3?'800 36px ':'32px ')+FONT;c.fillStyle=last?'#B3261E':'#1B2447';if(i===0){c.fillStyle='#58627F';c.font='28px '+FONT}
     ls.forEach(function(l,j){c.fillText(l,pad,y+38+j*50)});y+=ls.length*50+16});
-  c.fillStyle='#58627F';c.font='24px '+FONT;c.fillText('JW의 AI 작업실 · hayanfog9.github.io/saving-calc-3k8d/',pad,H-52);
+  c.fillStyle='#58627F';c.font='24px '+FONT;c.fillText('시침이네 테마가게 · hayanfog9.github.io/saving-calc-3k8d/',pad,H-52);
   cv.toBlob(function(bl){if(!bl){toast('이미지를 만들지 못했어요');return}var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='saving-calc.png';document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href)},1000);toast('이미지를 저장했어요')},'image/png')}
 $('kind').onchange=function(){$('amtl').textContent=this.value==='save'?'월 납입액(원)':'예치금(원)'};
 $('go').onclick=run;$('save').onclick=saveImg;

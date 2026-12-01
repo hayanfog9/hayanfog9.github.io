@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>나만의 로또 번호 생성기 | JW의 AI 작업실</title>
+<title>나만의 로또 번호 생성기 | 시침이네 테마가게</title>
 <meta name="description" content="생일과 행운의 숫자를 넣으면 숫자마다 이유가 붙은 로또 6/45 번호 5게임을 만들어 줘요. 재미용이며 당첨 확률은 모든 번호가 같아요. 입력한 내용은 저장하거나 전송하지 않아요.">
 <link rel="canonical" href="https://hayanfog9.github.io/lotto-pick-5n8c/">
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
@@ -139,7 +139,7 @@ a{color:var(--acc)}footer{font-size:13px;color:var(--ink2);margin-top:26px}
 <li>당첨번호 숫자는 보너스 번호를 빼고 센 횟수예요. 보너스 번호는 최근 1달 목록에만 따로 표시했어요.</li>
 <li>지난 기록은 매달 첫 영업일에 갱신해요.</li>
 </ul></div>
-<footer>© <a href="https://hayanfog9.github.io/">JW의 AI 작업실</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
+<footer>© <a href="https://hayanfog9.github.io/">시침이네 테마가게</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
 </div>
 <div id="toast" role="status"></div>
 <script>
@@ -212,7 +212,7 @@ function saveImg(){if(!last)return;var W=1080,pad=56,cv=document.createElement('
   var y=190;last.games.forEach(function(g,i){c.fillStyle='#1B2447';c.font='800 26px '+FONT;c.fillText((i+1)+'게임',pad,y+30);
     g.forEach(function(p,k){var x=pad+130+k*140;c.beginPath();c.arc(x+34,y+22,34,0,7);c.fillStyle=cols[bcls(p.n)];c.fill();c.fillStyle='#fff';c.font='800 32px '+FONT;c.textAlign='center';c.fillText(p.n,x+34,y+33);c.textAlign='left'});
     c.fillStyle='#58627F';c.font='22px '+FONT;blocks[i].forEach(function(l,j){c.fillText(l,pad,y+88+j*30)});y+=84+blocks[i].length*30+22});
-  c.fillStyle='#B3261E';c.font='800 26px '+FONT;c.fillText('재미용이며 당첨 확률은 모든 번호가 같습니다',pad,y+40);c.fillStyle='#58627F';c.font='22px '+FONT;c.fillText('로또 구매는 만 19세 이상 · JW의 AI 작업실 hayanfog9.github.io/lotto-pick-5n8c/',pad,y+80);
+  c.fillStyle='#B3261E';c.font='800 26px '+FONT;c.fillText('재미용이며 당첨 확률은 모든 번호가 같습니다',pad,y+40);c.fillStyle='#58627F';c.font='22px '+FONT;c.fillText('로또 구매는 만 19세 이상 · 시침이네 테마가게 hayanfog9.github.io/lotto-pick-5n8c/',pad,y+80);
   cv.toBlob(function(bl){if(!bl){toast('이미지를 만들지 못했어요');return}var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='lotto-5games-'+last.ds+'.png';document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href)},1000);toast('이미지를 저장했어요')},'image/png')}
 /* ---- 지난 기록 ---- */
 var LAST=D[D.length-1],P={m:5,q:13,y:52},per='m';

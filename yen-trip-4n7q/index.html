@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>엔화 여행 경비 계산기 | JW의 AI 작업실</title>
+<title>엔화 여행 경비 계산기 | 시침이네 테마가게</title>
 <meta name="description" content="숙박, 식비, 교통, 입장료, 쇼핑 같은 일본 여행 경비를 엔으로 적고 내가 넣은 환율을 곱하면 항목별 원화와 총합, 1인당 금액을 보여 줘요. 실시간 환율이 아니에요. 입력한 내용은 저장하거나 전송하지 않아요.">
 <link rel="canonical" href="https://hayanfog9.github.io/yen-trip-4n7q/">
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
@@ -97,7 +97,7 @@ a{color:var(--acc)}footer{font-size:13px;color:var(--ink2);margin-top:26px}
 <li>항목 이름은 바꿀 수 있고, 항목을 더하거나 지울 수 있어요. 숙박, 식비, 교통, 입장료, 쇼핑은 처음에 들어 있는 예시 이름이에요.</li>
 <li>환율만 따로 바꿔 보려면 <a href="https://hayanfog9.github.io/fx-convert-7q5m/">환율 환산 계산기</a>를 쓰세요.</li>
 </ul></div>
-<footer>© <a href="https://hayanfog9.github.io/">JW의 AI 작업실</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
+<footer>© <a href="https://hayanfog9.github.io/">시침이네 테마가게</a> · 이 페이지는 AI(Claude)의 도움으로 만들었어요<br>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</footer>
 </div>
 <div id="toast" role="status"></div>
 <script>
@@ -141,7 +141,7 @@ function saveImg(){if(!window._lines)return;var W=1080,pad=56,L=window._lines,cv
   c.font='800 40px '+FONT;c.fillText('엔화 여행 경비 목록',pad,100);var y=150;
   rows.forEach(function(ls,i){var last=i>=L.length-1,tot=L[i].indexOf('합계')===0||L[i].indexOf('1인당')===0;c.font=(tot?'800 36px ':'32px ')+FONT;c.fillStyle=last?'#B3261E':'#1B2447';if(i===0){c.fillStyle='#58627F';c.font='28px '+FONT}
     ls.forEach(function(l,j){c.fillText(l,pad,y+38+j*50)});y+=ls.length*50+16;if(i===0||L[i].indexOf('합계')===0){c.fillStyle='#CBD2DF';c.fillRect(pad,y-6,W-pad*2,2)}});
-  c.fillStyle='#58627F';c.font='24px '+FONT;c.fillText('JW의 AI 작업실 · hayanfog9.github.io/yen-trip-4n7q/',pad,H-52);
+  c.fillStyle='#58627F';c.font='24px '+FONT;c.fillText('시침이네 테마가게 · hayanfog9.github.io/yen-trip-4n7q/',pad,H-52);
   cv.toBlob(function(bl){if(!bl){toast('이미지를 만들지 못했어요');return}var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='yen-trip-cost.png';document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(a.href)},1000);toast('이미지를 저장했어요')},'image/png')}
 $('add').onclick=function(){addRow('','');var l=document.querySelectorAll('.nm');l[l.length-1].focus()};
 $('go').onclick=run;$('save').onclick=saveImg;
