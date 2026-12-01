@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시침이네 크리스마스 배경화면 어드벤트 (무료 · 12/1~12/25) | 시침이네 테마가게</title>
+<meta name="description" content="12월 1일부터 25일까지 매일 아침 9시에 한 칸씩 열리는 무료 크리스마스 배경화면이에요. 아이폰·갤럭시 잠금화면용·홈화면용 9:16 그림을 꾹 눌러 저장해요.">
+<link rel="canonical" href="https://hayanfog9.github.io/talk-theme-8v2q/advent-2026/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="시침이네 크리스마스 배경화면 어드벤트 | 시침이네 테마가게">
+<meta property="og:description" content="12/1~12/25 매일 한 칸씩 열리는 무료 크리스마스 배경화면, 잠금화면·홈화면용.">
+<meta property="og:url" content="https://hayanfog9.github.io/talk-theme-8v2q/advent-2026/">
+<meta property="og:image" content="https://hayanfog9.github.io/talk-theme-8v2q/advent-2026/og-card-advent.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="/assets/sichim.css">
+<style>
+.doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.6rem;margin:1rem auto;max-width:620px}
+.door{position:relative;aspect-ratio:3/4;border:1px solid var(--line);border-radius:14px;background:var(--paper);font:inherit;color:var(--ink);cursor:pointer;padding:0;overflow:hidden;box-shadow:var(--shadow)}
+.door b{position:absolute;left:.45rem;top:.3rem;font:1.25rem var(--heading-font);z-index:1;text-shadow:0 0 4px #fff}
+.door img{width:100%;height:100%;object-fit:cover;display:block}
+.door.locked{background:repeating-linear-gradient(45deg,var(--cream),var(--cream) 8px,#F7EEF8 8px,#F7EEF8 16px);cursor:default}
+.door.locked span,.door.soon span{position:absolute;inset:auto .3rem .5rem;font-size:.72rem;color:var(--muted);text-align:center}
+.door.today{outline:3px solid var(--lavender)}
+#view{border:0;border-radius:18px;padding:0;max-width:min(92vw,420px);background:var(--paper);color:var(--ink)}
+#view::backdrop{background:rgb(90 70 54 / 45%)}
+#view .in{padding:1rem}
+#view img{max-width:100%;max-height:58vh;border-radius:12px;display:block;margin:0 auto}
+#view .row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.75rem 0}
+@media (max-width:420px){.doors{gap:.4rem}.door b{font-size:1rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="brand-strip">
+  <a class="brand-home" href="/">
+    <img src="/assets/sichim-profile-800.png" alt="" width="48" height="48">
+    <span><span class="brand-name">시침이네 테마가게</span><span class="brand-subtitle">무료 카톡테마</span></span>
+  </a>
+  <a class="btn btn--pink btn--small" href="https://blog.naver.com/hayanfog" target="_blank" rel="noopener">네이버 블로그</a>
+</header>
+<main>
+<nav class="top" aria-label="도서관"><a href="/talk-theme-8v2q/">카톡 테마 도서관</a></nav>
+<div class="page-intro">
+<h1>시침이네 크리스마스 배경화면 어드벤트</h1>
+<p class="lead">12월 1일부터 25일까지 매일 아침 9시(한국 시간)에 문이 하나씩 열려요. 열린 문을 누르면 9:16 배경화면이 나오고, 지난 날짜 문도 계속 받을 수 있어요. 개인 사용은 무료예요.</p>
+</div>
+<div class="doors" id="doors"></div>
+<div class="box">
+<h2 class="sec">어떻게 저장하나요?</h2>
+<ol>
+<li>열린 문을 눌러 그림을 열어요.</li>
+<li>그림을 꾹 눌러 저장하거나, 아래 '잠금화면용 받기'·'홈화면용 받기' 단추를 눌러요. 홈화면용은 아이콘이 잘 보이게 살짝 흐리게 만든 판이에요.</li>
+<li>아이폰은 사진 앱에서 그림을 열고 공유 → 배경화면으로 사용, 갤럭시는 갤러리에서 그림을 열고 더보기 → 배경화면으로 설정을 골라요(메뉴는 기종·버전마다 달라요).</li>
+</ol>
+</div>
+<div class="notice">
+<p>그림은 시침이네 테마가게 카톡 테마의 그림이에요. 마음에 드는 그림이 있으면 문 안의 링크에서 같은 카톡 테마도 받을 수 있어요.</p>
+<p>개인 폰 꾸미기에만 써 주세요. 파일을 다시 올리거나 팔지 마세요. 친구에게는 이 페이지 주소를 알려 주세요.</p>
+</div>
+</main>
+<dialog id="view"><div class="in"><img id="vimg" alt=""><p id="vname" style="margin:.6rem 0 0;font-weight:bold"></p><p class="cap" style="margin:.2rem 0 0">그림을 꾹 눌러 저장할 수 있어요.</p>
+<div class="row"><a class="btn" id="vlock" download>잠금화면용 받기</a><a class="btn btn--mint" id="vhome" download>홈화면용 받기</a></div>
+<p id="vpage" style="margin:.2rem 0"></p><button class="btn btn--pink btn--small" id="vclose" type="button">닫기</button></div></dialog>
+<footer>
+  <p>© 시침이네 테마가게 · 카카오와 관계없는 개인 제작물이에요 · 그림 일부는 AI 도구를 활용해 만들었어요</p>
+  <p>방문 횟수 통계는 쿠키를 쓰지 않는 GoatCounter로 집계해요</p>
+</footer>
+</div>
+<script>
+var DATA=[{"n": 1, "lock": "files/d01-lock-1080x1920.jpg", "home": "files/d01-home-1080x1920.jpg", "th": "thumb/d01-360.jpg", "name": "파스텔 쿠키 부엌", "page": "../pastelcookiekitchen/"}, {"n": 2, "lock": "files/d02-lock-1080x1920.jpg", "home": "files/d02-home-1080x1920.jpg", "th": "thumb/d02-360.jpg", "name": "시침이네 테마가게", "page": "../sichimshop/"}, {"n": 3, "lock": "files/d03-lock-1080x1920.jpg", "home": "files/d03-home-1080x1920.jpg", "th": "thumb/d03-360.jpg", "name": "Y2K 크리스마스 스티커", "page": "../y2kxmasstickers/"}, {"n": 4, "lock": "files/d04-lock-1080x1920.jpg", "home": "files/d04-home-1080x1920.jpg", "th": "thumb/d04-360.jpg", "name": "파스텔 캔디케인", "page": "../pastelcandycane/"}, {"n": 5, "lock": "files/d05-lock-1080x1920.jpg", "home": "files/d05-home-1080x1920.jpg", "th": "thumb/d05-360.jpg", "name": "한 줄 드로잉 트리", "page": "../onelinetree/"}, {"n": 6, "lock": "files/d06-lock-1080x1920.jpg", "home": "files/d06-home-1080x1920.jpg", "th": "thumb/d06-360.jpg", "name": "리스 걸린 나무 문", "page": "../wreathdoor/"}, {"n": 7, "lock": "files/d07-lock-1080x1920.jpg", "home": "files/d07-home-1080x1920.jpg", "th": "thumb/d07-360.jpg", "name": "파스텔 눈사람", "page": "../pastelsnowman/"}, {"n": 8, "lock": "files/d08-lock-1080x1920.jpg", "home": "files/d08-home-1080x1920.jpg", "th": "thumb/d08-360.jpg", "name": "선물 상자 리본", "page": "../giftribbon/"}, {"n": 9, "lock": "files/d09-lock-1080x1920.jpg", "home": "files/d09-home-1080x1920.jpg", "th": "thumb/d09-360.jpg", "name": "벽난로와 털양말", "page": "../fireplacesocks/"}, {"n": 10, "lock": "files/d10-lock-1080x1920.jpg", "home": "files/d10-home-1080x1920.jpg", "th": "thumb/d10-360.jpg", "name": "디스코볼 연말 파티", "page": "../discoparty/"}, {"n": 11, "lock": "files/d11-lock-1080x1920.jpg", "home": "files/d11-home-1080x1920.jpg", "th": "thumb/d11-360.jpg", "name": "별빛 겨울 산장", "page": "../starlitcabin/"}, {"n": 12, "lock": "files/d12-lock-1080x1920.jpg", "home": "files/d12-home-1080x1920.jpg", "th": "thumb/d12-360.jpg", "name": "첫눈 우체통", "page": "../firstsnowpost/"}, {"n": 13, "lock": "files/d13-lock-1080x1920.jpg", "home": "files/d13-home-1080x1920.jpg", "th": "thumb/d13-360.jpg", "name": "한 장 남은 달력과 차", "page": "../calendartea/"}, {"n": 14, "lock": "files/d14-lock-1080x1920.jpg", "home": "files/d14-home-1080x1920.jpg", "th": "thumb/d14-360.jpg", "name": "새해 소원 풍선", "page": "../wishballoon/"}, {"n": 15, "lock": "files/d15-lock-1080x1920.jpg", "home": "files/d15-home-1080x1920.jpg", "th": "thumb/d15-360.jpg", "name": "은빛 겨울 스케이트장", "page": "../silverskaterink/"}, {"n": 16, "lock": "files/d16-lock-1080x1920.jpg", "home": "files/d16-home-1080x1920.jpg", "th": "thumb/d16-360.jpg", "name": "첫눈 골목", "page": "../firstsnowalley/"}, {"n": 17, "lock": "files/d17-lock-1080x1920.jpg", "home": "files/d17-home-1080x1920.jpg", "th": "thumb/d17-360.jpg", "name": "귤 한 상자 겨울 방", "page": "../tangerineroom/"}, {"n": 18, "lock": "files/d18-lock-1080x1920.jpg", "home": "files/d18-home-1080x1920.jpg", "th": "thumb/d18-360.jpg", "name": "붕어빵 포장마차", "page": "../fishbreadstall/"}, {"n": 19, "lock": "files/d19-lock-1080x1920.jpg", "home": "files/d19-home-1080x1920.jpg", "th": "thumb/d19-360.jpg", "name": "달빛 호수", "page": "../moonlake/"}, {"n": 20}, {"n": 21}, {"n": 22}, {"n": 23}, {"n": 24}, {"n": 25}];
+var now=Date.now(), box=document.getElementById('doors'), dlg=document.getElementById('view');
+DATA.forEach(function(d){
+  var b=document.createElement('button'); b.type='button'; b.className='door';
+  var open=now>=Date.UTC(2026,11,d.n,0,0);   // 그날 한국 시간 09:00
+  var isToday=open&&now<Date.UTC(2026,11,d.n+1,0,0);
+  b.innerHTML='<b>'+d.n+'</b>';
+  if(!open){b.classList.add('locked');b.disabled=true;b.innerHTML+='<span>'+d.n+'일에 열려요</span>';b.setAttribute('aria-label','12월 '+d.n+'일 문, 아직 잠김');}
+  else if(!d.lock){b.classList.add('soon');b.disabled=true;b.innerHTML+='<span>준비 중이에요</span>';}
+  else{b.innerHTML+='<img src="'+d.th+'" alt="12월 '+d.n+'일 배경화면: '+d.name+'" loading="lazy">';b.setAttribute('aria-label','12월 '+d.n+'일 문 열기: '+d.name);
+    b.onclick=function(){document.getElementById('vimg').src=d.lock;document.getElementById('vname').textContent='12월 '+d.n+'일 · '+d.name;
+      document.getElementById('vlock').href=d.lock;document.getElementById('vhome').href=d.home;
+      document.getElementById('vpage').innerHTML=d.page?'<a href="'+d.page+'">이 그림의 카톡 테마 받기 →</a>':'';
+      if(dlg.showModal)dlg.showModal();else window.open(d.lock);};}
+  if(isToday)b.classList.add('today');
+  box.appendChild(b);});
+document.getElementById('vclose').onclick=function(){dlg.close();};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+</script>
+<script data-goatcounter="https://hayanfog.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
