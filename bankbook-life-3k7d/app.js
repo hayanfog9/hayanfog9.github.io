@@ -43,7 +43,7 @@
   }
   function gc(path) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, event: true }); } catch (e) {} }
   // 만든 사람의 다른 것들(새 창). 누른 횟수만 센다
-  const MORE = [["blog", "네이버 블로그", "https://blog.naver.com/hayanfog"], ["youtube", "유튜브 쇼츠", "https://www.youtube.com/@jwailab"], ["hub", "계산기 모음", "https://hayanfog9.github.io/"]];
+  const MORE = [["blog", "네이버 블로그", "https://blog.naver.com/hayanfog"], ["youtube", "유튜브 쇼츠", "https://www.youtube.com/channel/UCGGyzhbxvWeT0f-KrIwjLQQ"], ["hub", "계산기 모음", "https://hayanfog9.github.io/"]];
   const moreHtml = () => MORE.map((m) => `<a href="${m[2]}" target="_blank" rel="noopener" data-more="${m[0]}">${m[1]}</a>`).join("");
   function bindMore(root) { root.querySelectorAll("a[data-more]").forEach((a) => a.addEventListener("click", () => gc("event-" + a.dataset.more))); }
   // 작은 픽셀 그림(8x8). 그림 파일 없이 코드로 그린다
